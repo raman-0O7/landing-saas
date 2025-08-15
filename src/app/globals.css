@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn {
+    @apply px-4 py-2 font-medium rounded-lg inline-flex items-center justify-center tracking-tight;
+  }
+
+  .btn-primary {
+    @apply bg-black text-white;
+  }
+
+  .btn-text {
+    @apply bg-transparent text-black;
+  }
+
+  .logo-ticker-image {
+    @apply h-8 w-auto;
+  }
+
+  .tag {
+    @apply text-sm border border-[#222]/10 px-3 py-1 rounded-lg inline-flex tracking-tight;
+  }
+
+  .section-title {
+    @apply text-center font-bold text-3xl md:text-[54px] md:leading-[60px] tracking-tighter bg-gradient-to-b from-black to-[#001e80] text-transparent bg-clip-text;
+  }
+
+  .section-description {
+    @apply text-center tracking-tight text-[#020d3e] leading-[30px] text-[22px];
+  }
+
+  .section-heading {
+    @apply max-w-[560px] mx-auto;
+  }
+
+  .card {
+    @apply p-10 shadow-[0_7px_14px_#eaeaea] border border-[#f1f1f1] rounded-3xl max-w-xs w-full;
+  }
+}
